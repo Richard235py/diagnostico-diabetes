@@ -1,5 +1,5 @@
 """
-Autor: Richard Torreblanca
+Autor: Richard Anderson Torreblanca
 Link Google Colab
     https://colab.research.google.com/drive/1DROmLdaGpeD9T_VmwRDIk8kj80roeQN1
 """
