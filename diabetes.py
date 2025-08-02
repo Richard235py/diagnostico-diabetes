@@ -1,4 +1,6 @@
-"""Link Google Colab
+"""
+Autor: Richard Torreblanca
+Link Google Colab
     https://colab.research.google.com/drive/1DROmLdaGpeD9T_VmwRDIk8kj80roeQN1
 """
 
@@ -13,7 +15,7 @@ from sklearn import tree
 import matplotlib.pyplot as plt
 import time
 
-# 1. Aca se carga prepara el dataset
+# 1. Se prepara el dataset
 @st.cache_data
 def cargar_datos():
   url = "https://raw.githubusercontent.com/jbrownlee/Datasets/master/pima-indians-diabetes.data.csv"
@@ -47,7 +49,7 @@ st.markdown("---")
 st.subheader("Visualización del Modelo")
 st.write("Si deseas ver el árbol de decisión, presiona el botón a continuación.")
 if st.button("📊 Mostrar árbol de decisión"):
-  fig, ax = plt.subplots(figsize=(15, 7)) # Create figure and axes
+  fig, ax = plt.subplots(figsize=(15, 7)) 
   tree.plot_tree(modelo, feature_names=X.columns, class_names=["No Diabetes", "Diabetes"], filled=True, rounded=True, ax=ax) # Pass axes to plot_tree
   st.pyplot(fig)
 
